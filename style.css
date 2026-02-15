@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(160deg, #0f172a, #020617, #064e3b);
+    background-attachment: fixed;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:25px;
+}
+
+h1{
+    background: linear-gradient(90deg,#4ade80,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.sub{
+    opacity:.7;
+}
+
+.contenedor-postres{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.postre{
+    background: rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;
+    padding:15px;
+    width:210px;
+    backdrop-filter: blur(10px);
+    text-align:center;
+    opacity:0;
+    transform: translateY(40px) scale(.96);
+}
+
+.postre img{
+    width:100%;
+    height:130px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.postre:hover{
+    transform: translateY(-6px) scale(1.03);
+    box-shadow:0 10px 25px rgba(0,255,150,.25);
+}
+
+.postre.mostrar{
+    opacity:1;
+    transform: translateY(0) scale(1);
+    transition: all .7s cubic-bezier(.2,.8,.2,1);
+}
+
+.cantidad{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin-top:10px;
+}
+
+.cantidad button{
+    background:linear-gradient(90deg,#22c55e,#16a34a);
+    border:none;
+    color:white;
+    padding:5px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.formulario{
+    max-width:400px;
+    margin:30px auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:20px;
+    background: rgba(255,255,255,0.05);
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+}
+
+.formulario input,
+.formulario select{
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+}
+
+.enviar{
+    background: linear-gradient(90deg,#22c55e,#16a34a);
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    color:white;
+    cursor:pointer;
+}
+
+.ubicacion{
+    background:#0ea5e9;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+}

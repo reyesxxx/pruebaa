@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff4d6d">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postres Italo Martinez</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>🍰 Postres Italo Martinez</h1>
+    <p class="sub">Dulces momentos en cada bocado</p>
+</header>
+
+<section class="contenedor-postres">
+
+    <div class="postre">
+        <img src="https://images.unsplash.com/photo-1605472561662-2a6b2d3e6d52" alt="">
+        <h3>Torta Chocolate</h3>
+        <p>S/ 8</p>
+        <div class="cantidad">
+            <button onclick="cambiarCantidad(this,-1)">-</button>
+            <span>0</span>
+            <button onclick="cambiarCantidad(this,1)">+</button>
+        </div>
+    </div>
+
+    <div class="postre">
+        <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7" alt="">
+        <h3>Cheesecake</h3>
+        <p>S/ 9</p>
+        <div class="cantidad">
+            <button onclick="cambiarCantidad(this,-1)">-</button>
+            <span>0</span>
+            <button onclick="cambiarCantidad(this,1)">+</button>
+        </div>
+    </div>
+
+    <div class="postre">
+        <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3" alt="">
+        <h3>Pie de Limón</h3>
+        <p>S/ 7</p>
+        <div class="cantidad">
+            <button onclick="cambiarCantidad(this,-1)">-</button>
+            <span>0</span>
+            <button onclick="cambiarCantidad(this,1)">+</button>
+        </div>
+    </div>
+
+</section>
+
+<section class="formulario">
+    <h2>🛵 Datos del Pedido</h2>
+
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <input type="text" id="telefono" placeholder="Tu número de teléfono">
+
+    <select id="tipoEntrega">
+        <option value="Delivery">Delivery</option>
+        <option value="Recojo en lugar">Recojo en lugar</option>
+    </select>
+
+    <input type="text" id="direccion" placeholder="Dirección (si es delivery)">
+    <button class="ubicacion" onclick="obtenerUbicacion()">
+        <i class="fa-solid fa-location-dot"></i> Enviar Ubicación
+    </button>
+
+    <select id="metodoPago">
+        <option value="Efectivo">Efectivo</option>
+        <option value="Yape">Yape</option>
+    </select>
+
+    <button class="enviar" onclick="enviarPedido()">Enviar Pedido por WhatsApp</button>
+</section>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+</body>
+</html>
